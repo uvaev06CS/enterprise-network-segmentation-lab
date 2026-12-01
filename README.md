@@ -49,4 +49,4 @@ The network isolates three functional segments behind an edge router (`RT1-EDGE`
 * [`configs/RT1-EDGE.cfg`](configs/RT1-EDGE.cfg) — Full Cisco IOS running configuration for the edge router.
 * [`configs/SW1-HQ.cfg`](configs/SW1-HQ.cfg) — Full Cisco IOS running configuration for the access switch.
 * [`topology/network-topology.drawio`](topology/network-topology.drawio) — Editable logical network diagram.
-* [`topology/lab-topology.unl`](topology/lab-topology.unl) — EVE-NG lab topology file.
+
