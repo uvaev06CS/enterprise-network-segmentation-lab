@@ -2,7 +2,7 @@
 
 A corporate network design and implementation lab built in **EVE-NG** using Cisco IOS. The project demonstrates **VLSM subnetting**, **Router-on-a-Stick** inter-VLAN routing, **DHCP** service provisioning, **SNAT (PAT) / DNAT** translation, and **Extended ACL** traffic isolation between corporate departments.
 
-![Network Topology](topology/network-topology.png)
+![Network Topology](topology/topology.png)
 
 ## Architecture Overview
 
@@ -46,7 +46,11 @@ The network isolates three functional segments behind an edge router (`RT1-EDGE`
 
 ## Repository Contents
 
-* [`configs/RT1-EDGE.cfg`](configs/RT1-EDGE.cfg) — Full Cisco IOS running configuration for the edge router.
-* [`configs/SW1-HQ.cfg`](configs/SW1-HQ.cfg) — Full Cisco IOS running configuration for the access switch.
-* [`topology/network-topology.drawio`](topology/network-topology.drawio) — Editable logical network diagram.
+## Repository Contents
+
+* [`configs/RT1-EDGE.txt`](configs/RT1-EDGE.txt) — Full Cisco IOS running configuration for the edge router.
+* [`configs/SW1-HQ.txt`](configs/SW1-HQ.txt) — Full Cisco IOS running configuration for the access switch.
+* [`topology/topology.drawio`](topology/topology.drawio) — Editable logical network diagram.
+* [`topology/topology.png`](topology/topology.png) — High-resolution network topology diagram.
+* [`screenshots/`](screenshots/) — Verification outputs for ACL isolation, DNAT translations, and outbound connectivity.
 
